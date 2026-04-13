@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+
+<body>
+  <nav id="desktop-nav">
+    <div class="logo">Afolabi Timilehin</div>
+    <div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <nav id="hamburger-nav">
+    <div class="logo">Afolabi Timilehin</div>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu-links">
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </div>
+    </div>
+  </nav>
+  <section id="profile">
+    <div class="section__pic-container">
+      <img id="imgg" src="./assets/professional pics.jpg" alt="Afolabi Timilehin profile picture" />
+    </div>
+    <div class="section__text">
+      <p class="section__text__p1">Hello, I'm</p>
+      <h1 class="title">Afolabi Timilehin</h1>
+      <p class="section__text__p2">Full-Stack Developer</p>
+      <div class="btn-container">
+        <button class="btn btn-color-2" onclick="window.open('./assets/Afolabi Timilehin - CV-2.pdf')">
+          Download CV
+        </button>
+        <button class="btn btn-color-1" onclick="openModal()">
+          Contact Info
+        </button>
+      </div>
+      <div id="socials-container">
+        <img src="./assets/linkedin.png" alt="My LinkedIn profile" class="icon"
+          onclick="location.href='https://linkedin.com/in/afolabitimilehin-147a262b9'" />
+        <img src="./assets/github.png" alt="My Github profile" class="icon"
+          onclick="location.href='https://github.com/TimmyLEEY'" />
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <p class="section__text__p1">Get To Know More</p>
+    <h1 class="title">About Me</h1>
+    <div class="section-container">
+
+      <div class="about-details-container">
+
+        <div class="about-containers">
+          <div class="details-container">
+            <img src="./assets/experience.png" alt="Experience icon" class="icon" />
+            <div class="experience-item">
+              <h3>Web Developer — Konsal (USA)</h3>
+              <p><em>Remote | Feb 2024</em></p>
+              <ul>
+                <li>Worked as part of an international team to build and maintain Konsal’s web platform, an organization
+                  based in the United States.</li>
+                <li>Developed responsive and dynamic front-end interfaces using <strong>React.js</strong>.</li>
+                <li>Built scalable backend services and REST APIs with <strong>Node.js</strong> and
+                  <strong>Express.js</strong>.
+                </li>
+                <li>Managed and structured application data using <strong>MongoDB</strong>.</li>
+                <li>Collaborated via Git and project management tools to deliver new features and resolve technical
+                  issues efficiently.</li>
+                <li>Enhanced site performance, usability, and responsiveness through best coding practices.</li>
+              </ul>
+            </div>
+            <br>
+            <div class="experience-item">
+              <h3>Freelance / Personal Web Developer</h3>
+              <p><em>Jan 2023 – Present</em></p>
+              <ul>
+                <li>Designed and deployed various personal and client-based web projects.</li>
+                <li>Created responsive UIs and smooth user experiences using <strong>HTML</strong>,
+                  <strong>CSS</strong>, <strong>JavaScript</strong>, and <strong>React</strong>.
+                </li>
+                <li>Integrated backend functionalities using <strong>Laravel</strong>, <strong>Node.js</strong>, and
+                  <strong>MySQL</strong>.
+                </li>
+                <li>Built and hosted sample projects such as portfolios, blogs, and e-commerce prototypes.</li>
+              </ul>
+            </div>
+
+          </div>
+          <div class="details-container">
+            <img src="./assets/education.png" alt="Education icon" class="icon" />
+            <h2>Education</h2>
+
+            <div class="education-item">
+              <h3>SQI College of ICT, Ibadan</h3>
+              <p><em>Diploma in Web Development | 2023 – 2024</em></p>
+              <p>Completed an intensive one-year training program focused on full-stack web development. Gained hands-on
+                experience building responsive websites and dynamic web applications using modern technologies.</p>
+              <p><strong>Key Skills Learned:</strong> HTML, CSS, JavaScript, React, PHP, Laravel, MySQL</p>
+            </div>
+          </div>
+          <div class="details-container">
+            <img src="./assets/education.png" alt="Education icon" class="icon" />
+            <h2>About Me</h2>
+            <p>
+              Hi! I’m Afolabi Timilehin, a passionate web developer with experience in building responsive and dynamic
+              web applications. I have a solid foundation in both front-end and back-end development, having worked with
+              technologies like <strong>JavaScript</strong>,<strong>React</strong>,
+              <strong>Node.js</strong>,<strong>Firebase</strong>, <strong>MongoDB</strong>,
+              <strong>PHP</strong>,<strong>Laravel</strong>,<strong>Vue</strong>, and <strong>MySQL</strong>.
+            </p>
+            <p>
+              I have contributed to international projects like <strong>Konsal (USA)</strong> and have also developed
+              personal projects that showcase my ability to turn ideas into functional websites. I enjoy learning new
+              technologies, solving problems, and creating seamless user experiences.
+            </p>
+            <p>
+              I’m currently looking to collaborate on innovative projects and grow as a full-stack developer.
+            </p>
+          </div>
+
+        </div>
+      </div>
+      <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'" />
+  </section>
+
+
+
+
+  <section id="experience">
+    <p class="section__text__p1">Explore My</p>
+    <h1 class="title">Experience</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+        <div class="details-container21">
+          <h2 class="experience-sub-title">Frontend Development</h2>
+          <div class="article-container">
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>HTML</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>CSS</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Bootsrap</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>JavaScript</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>TypeScript</h3>
+                <p>Basic</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Vue</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+        <div class="details-container21">
+          <h2 class="experience-sub-title">Backend Development</h2>
+          <div class="article-container">
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>PHP</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Node JS</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Laravel</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Git</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Firebase</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
+  </section>
+  <section id="projects">
+    <p class="section__text__p1">Browse My Recent</p>
+    <h1 class="title">Projects</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img src="./assets/KONASAL LOGO 1_copy.d6179f6b462a6e76cff0.png" alt="Project 1" class="project-img" />
+          </div>
+          <h2 class="experience-sub-title project-title">Project One</h2>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn"
+              onclick="location.href='https://github.com/TimmyLEEY/konasal-insurance'">
+              Github
+            </button>
+            <button class="btn btn-color-2 project-btn" onclick="location.href='https://konasallp.com/'">
+              Live Demo
+            </button>
+          </div>
+        </div>
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img src="./assets/WhatsApp_Image_2025-03-26_at_7.59.15_AM-removebg-preview-e1744240003424.png"
+              alt="Project 2" class="project-img" />
+          </div>
+          <h2 class="experience-sub-title project-title">Project Two</h2>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+              Github
+            </button>
+            <button class="btn btn-color-2 project-btn" onclick="location.href='https://elselamart.com/'">
+              Live Demo
+            </button>
+          </div>
+        </div>
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img src="./assets/logo1 (1).png" alt="Project 3" class="project-img" />
+          </div>
+          <h2 class="experience-sub-title project-title">Project Three</h2>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn"
+              onclick="location.href='https://github.com/TimmyLEEY/property-management-system/'">
+              Github
+            </button>
+            <button class="btn btn-color-2 project-btn" onclick="location.href='https://siteryxhome.rf.gd/?i=1'">
+              Live Demo
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
+  </section>
+  <section id="contact">
+    <p class="section__text__p1">Get in Touch</p>
+    <h1 class="title">Contact Me</h1>
+    <div class="contact-info-upper-container">
+      <div class="contact-info-container">
+        <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
+        <p><a href="mailto:afolabitimilehin12@gmail.com@gmail">afolabitimilehin12@gmail.com</a></p>
+      </div>
+      <div class="contact-info-container">
+        <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
+        <p><a href="https://www.linkedin.com/in/afolabi-timilehin-147a262b9/">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <nav>
+      <div class="nav-links-container">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p>Copyright &#169; 2025 Afolabi Timilehin. All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+
+ <div id="contactModal" class="modal">
+  <div class="modal-box">
+    
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+
+    <h2>Let’s Connect</h2>
+    <p class="subtitle">Reach out anytime 👇</p>
+
+    <div class="contact-item">
+      <p>Email</p>
+      <div class="contact-row">
+        <span id="emailText">afolabitimilehin12@gmail.com</span>
+        <button onclick="copyEmail()">Copy</button>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <p>LinkedIn</p>
+      <a href="https://www.linkedin.com/in/afolabi-timilehin-147a262b9/" target="_blank">
+        Visit Profile
+      </a>
+    </div>
+
+    <div class="contact-item">
+      <p>WhatsApp</p>
+      <a href="https://wa.me/2348137047312" target="_blank">
+        Chat on WhatsApp
+      </a>
+    </div>
+
+  </div>
+</div>
+</body>
+
+</html>
