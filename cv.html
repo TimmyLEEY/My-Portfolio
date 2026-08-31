@@ -3,201 +3,391 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Afolabi Timilehin - CV</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afolabi Timilehin - Backend Developer CV</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
     <style>
-        body {
+        * {
             margin: 0;
-            font-family: "Segoe UI", Arial, sans-serif;
-            background: #f4f6f9;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f5f7fb;
+            color: #333;
+            line-height: 1.6;
         }
 
         .container {
-            display: flex;
-            max-width: 1000px;
+            width: 900px;
+            max-width: 95%;
             margin: 30px auto;
             background: #fff;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
         }
 
-        .sidebar {
-            width: 30%;
+        header {
             background: #0f172a;
             color: #fff;
-            padding: 30px 20px;
+            padding: 35px 40px;
         }
 
-        .sidebar h1 {
-            font-size: 22px;
-            margin-bottom: 5px;
+        header h1 {
+            font-size: 36px;
         }
 
-        .sidebar p {
-            font-size: 14px;
-            margin: 5px 0;
+        header h3 {
+            font-weight: 400;
+            margin-top: 5px;
+            color: #cbd5e1;
         }
 
-        .sidebar h2 {
-            margin-top: 25px;
-            font-size: 16px;
-            border-bottom: 1px solid #334155;
-            padding-bottom: 5px;
-        }
-
-        .main {
-            width: 70%;
-            padding: 30px;
-        }
-
-        .main h2 {
-            color: #0f172a;
+        .contact {
             margin-top: 20px;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 5px;
-        }
-
-        .job {
-            margin-bottom: 15px;
-        }
-
-        .job h3 {
-            margin: 5px 0;
-        }
-
-        .job p {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
             font-size: 14px;
-            color: #555;
+        }
+
+        main {
+            padding: 40px;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            color: #2563eb;
+            font-size: 22px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #2563eb;
+            display: inline-block;
+            padding-bottom: 4px;
+        }
+
+        .summary {
+            font-size: 15px;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .skill {
+            background: #eff6ff;
+            padding: 10px 15px;
+            border-radius: 6px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+        }
+
+        .project h4 {
+            color: #111827;
+        }
+
+        .project p {
+            margin-top: 6px;
         }
 
         ul {
-            margin: 5px 0 10px 20px;
+            padding-left: 18px;
         }
 
-        li {
-            margin-bottom: 5px;
+        .education {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 18px;
         }
 
-        .tag {
-            display: inline-block;
-            background: #1e293b;
-            color: #fff;
-            padding: 5px 8px;
-            margin: 3px;
-            font-size: 12px;
-            border-radius: 5px;
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f1f5f9;
+            color: #555;
+        }
+
+        @media(max-width:700px) {
+
+            .skills {
+                grid-template-columns: 1fr;
+            }
+
+            .education {
+                flex-direction: column;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
         }
     </style>
+
 </head>
 
 <body>
 
     <div class="container">
 
-        <!-- Sidebar -->
-        <div class="sidebar">
+        <header>
+
             <h1>Afolabi Timilehin</h1>
-            <p>Full-Stack Developer</p>
 
-            <h2>Contact</h2>
-            <p>Email: afolabitimilehin12@gmail.com</p>
-            <p>LinkedIn: linkedin.com/in/afolabi-timilehin-147a262b9</p>
-            <p>Phone:+2348137047312</p>
+            <h3>Backend Developer</h3>
 
-            <h2>Skills</h2>
-            <div>
-                <span class="tag">HTML</span>
-                <span class="tag">CSS</span>
-                <span class="tag">JavaScript</span>
-                <span class="tag">React</span>
-                <span class="tag">Vue</span>
-                <span class="tag">Bootstrap</span>
-                <span class="tag">Node.js</span>
-                <span class="tag">Express</span>
-                <span class="tag">PHP</span>
-                <span class="tag">Laravel</span>
-                <span class="tag">MongoDB</span>
-                <span class="tag">MySQL</span>
-                <span class="tag">Firebase</span>
-                <span class="tag">Git</span>
+            <div class="contact">
+                <span>📞 +234 813 704 7312</span>
+                <span>📧 afolabitimilehin12@gmail.com</span>
+                <span>🌍 LaGOS, Nigeria</span>
+                <span>💻 github.com/TimmyLEEY</span>
+                <span>🔗 linkedin.com/in/afolabitimilehin-147a262b9</span>
             </div>
 
-            <h2>Education</h2>
-            <p><strong>Tai Solarin University</strong><br>B.Sc. Health Education<br>2023</p>
-            <p><strong>NYSC</strong><br>Completed 2025</p>
-            <p><strong>SQI College of ICT</strong><br>Web Development Diploma<br>2024 – 2025</p>
+        </header>
 
-        </div>
+        <main>
 
-        <!-- Main -->
-        <div class="main">
+            <section>
 
-            <h2>Professional Summary</h2>
-            <p>
-                Full-Stack Developer with proven experience building and deploying real-world web applications
-                independently.
-                Specialized in React, Node.js, and Laravel, with strong ability to transform UI/UX designs into
-                functional, scalable products.
-                Experienced in working with international clients and delivering production-ready solutions.
-            </p>
+                <h2 class="section-title">Professional Summary</h2>
 
-            <h2>Experience</h2>
+                <p class="summary">
 
-            <div class="job">
-                <h3>Web Developer — Konsal (USA)</h3>
-                <p><em>Feb 2025 | Remote</em></p>
+                    Backend Developer with hands-on experience building scalable web applications and RESTful APIs using
+                    Node.js, Express.js, Laravel, PHP, MongoDB, and MySQL. Experienced in authentication systems,
+                    database design, API integration, deployment, and backend optimization. Passionate about writing
+                    clean, maintainable code and delivering reliable backend solutions in collaborative remote
+                    environments.
+
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2 class="section-title">Technical Skills</h2>
+
+                <div class="skills">
+
+                    <div class="skill">Node.js</div>
+                    <div class="skill">Express.js</div>
+                    <div class="skill">Laravel</div>
+                    <div class="skill">PHP</div>
+                    <div class="skill">JavaScript (ES6+)</div>
+                    <div class="skill">REST API Development</div>
+                    <div class="skill">MongoDB</div>
+                    <div class="skill">MySQL</div>
+                    <div class="skill">JWT Authentication</div>
+                    <div class="skill">Git & GitHub</div>
+                    <div class="skill">React.js</div>
+                    <div class="skill">Tailwind CSS</div>
+                    <div class="skill">Bootstrap</div>
+                    <div class="skill">Cloudinary</div>
+                    <div class="skill">Postman</div>
+                    <div class="skill">Render & Netlify</div>
+
+                </div>
+
+            </section>
+
+            <section>
+
+                <h2 class="section-title">Projects</h2>
+
+                <div class="project">
+
+                    <h4>Hostel Management System</h4>
+
+                    <p>
+
+                        A full-stack hostel management application that streamlines student accommodation processes.
+                        Features include student registration, hostel applications, room allocation, admin approval
+                        workflows, dashboard analytics, and secure role-based authentication.
+
+                    </p>
+
+                    <p><strong>Technologies:</strong> Node.js, Express.js, React.js, MongoDB, Tailwind CSS, JWT, Git</p>
+
+                </div>
+
+                <div class="project">
+
+                    <h4>Rental Management System</h4>
+
+                    <p>
+
+                        Developed a rental property management platform that enables landlords and administrators to
+                        manage properties, tenants, rent payments, maintenance requests, and occupancy records through a
+                        centralized dashboard with secure authentication.
+
+                    </p>
+
+                    <p><strong>Technologies:</strong> Node.js, Express.js, React.js, MongoDB, Tailwind CSS, JWT</p>
+
+                </div>
+
+                <div class="project">
+
+                    <h4>Konasal Insurance Platform</h4>
+
+                    <p>
+
+                        Built and maintained backend services for an insurance platform, including user authentication,
+                        protected APIs, insurance application forms, customer management, and secure data storage.
+                        Collaborated with the frontend to deliver a responsive production-ready application.
+
+                    </p>
+
+                    <p><strong>Technologies:</strong> Node.js, Express.js, MongoDB, React.js, Tailwind CSS, JWT
+                        Authentication</p>
+
+                </div>
+
+                <div class="project">
+
+                    <h4>Reusable Authentication API</h4>
+
+                    <p>
+
+                        Developed a reusable authentication backend that can be integrated into multiple web
+                        applications. Features include user registration, login, password hashing, JWT authentication,
+                        email verification, forgot password, password reset, and role-based authorization.
+
+                    </p>
+
+                    <p><strong>Technologies:</strong> Node.js, Express.js, MongoDB, JWT, Bcrypt, Nodemailer</p>
+
+                </div>
+
+            </section>
+
+            <section>
+
+                <h2 class="section-title">Professional Experience</h2>
+
+                <div class="project">
+
+                    <h4>Backend Developer – Hostel Management System</h4>
+
+                    <p><strong>Personal Project | 2026</strong></p>
+
+                    <ul>
+                        <li>Designed and developed a complete hostel management platform using Node.js, Express.js,
+                            MongoDB, React.js, and Tailwind CSS.</li>
+                        <li>Implemented secure authentication and role-based access for administrators and students.
+                        </li>
+                        <li>Built modules for student registration, hostel applications, room allocation, approvals, and
+                            dashboard analytics.</li>
+                        <li>Developed RESTful APIs and integrated MongoDB for efficient data management.</li>
+                    </ul>
+
+                </div>
+
+                <div class="project">
+
+                    <h4>Full Stack Developer – Rental Management System</h4>
+
+                    <p><strong>Personal Project | 2026</strong></p>
+
+                    <ul>
+                        <li>Built a rental property management application to manage tenants, landlords, properties,
+                            rent payments, and maintenance requests.</li>
+                        <li>Developed secure backend APIs using Node.js and Express.js.</li>
+                        <li>Designed database models using MongoDB to manage rental records efficiently.</li>
+                        <li>Implemented authentication, authorization, and responsive frontend integration.</li>
+                    </ul>
+
+                </div>
+
+                <div class="project">
+
+                    <h4>Backend Developer – Konasal Insurance Platform</h4>
+
+                    <p><strong>Freelance Project | 2026</strong></p>
+
+                    <ul>
+                        <li>Developed backend APIs for an insurance platform using Node.js and Express.js.</li>
+                        <li>Implemented user authentication, protected routes, and form submission workflows.</li>
+                        <li>Integrated MongoDB for secure storage of customer and insurance application data.</li>
+                        <li>Collaborated with the frontend to deliver a responsive and scalable web application.</li>
+                        <li>Participated in deployment, testing, debugging, and production maintenance.</li>
+                    </ul>
+
+                </div>
+
+            </section>
+
+            <section>
+
+                <h2 class="section-title">Education</h2>
+
+                <div class="education">
+
+                    <div>
+
+                        <strong>SQI College of ICT</strong>
+
+                        <p>Software Engineering (Web Development)</p>
+
+                    </div>
+
+                </div>
+
+                <div class="education">
+
+                    <div>
+
+                        <strong>Tai Solarin University of Education</strong>
+
+                        <p>B.Sc. Health Education</p>
+
+                    </div>
+
+                    <div>
+
+                        <p>Graduated: 2023</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section>
+
+                <h2 class="section-title">Soft Skills</h2>
+
                 <ul>
-                    <li>Sole developer responsible for building and maintaining the company’s web platform.</li>
-                    <li>Translated UI/UX designs into fully functional web applications.</li>
-                    <li>Developed frontend using React.js for dynamic and responsive user interfaces.</li>
-                    <li>Built backend APIs using Node.js and Express.js.</li>
-                    <li>Managed database architecture using MongoDB.</li>
-                    <li>Worked closely with designers to implement visuals and improve user experience.</li>
+
+                    <li>Problem Solving</li>
+                    <li>Team Collaboration</li>
+                    <li>Communication</li>
+                    <li>Time Management</li>
+                    <li>Attention to Detail</li>
+                    <li>Remote Work Collaboration</li>
+
                 </ul>
-            </div>
 
-            <div class="job">
-                <h3>Freelance Web Developer</h3>
-                <p><em>Jan 2023 – Present</em></p>
-                <ul>
-                    <li>Designed and developed multiple web applications for personal and client use.</li>
-                    <li>Built responsive interfaces using HTML, CSS, JavaScript, and React.</li>
-                    <li>Integrated backend systems using Laravel, Node.js, and MySQL.</li>
-                    <li>Maintained and continuously updated a live e-commerce platform (elselamart.com), improving
-                        performance and user experience.</li>
-                    <li>Deployed and managed production websites.</li>
-                </ul>
-            </div>
+            </section>
 
-            <h2>Projects</h2>
+        </main>
 
-            <div class="job">
-                <h3>Konsal Insurance Platform</h3>
-                <ul>
-                    <li>Full-stack insurance platform built independently.</li>
-                    <li>Technologies: React, Node.js, MongoDB</li>
-                    <li>Live: https://konasallp.com</li>
-                    <li>GitHub: https://github.com/TimmyLEEY/konasal-insurance</li>
-                </ul>
-            </div>
+        <footer>
 
-            <div class="job">
-                <h3>E-commerce Website (Elselamart)</h3>
-                <ul>
-                    <li>Developed and currently maintain a live e-commerce platform.</li>
-                    <li>Regularly update features, fix bugs, and optimize performance.</li>
-                    <li>Live: https://elselamart.com</li>
-                </ul>
-            </div>
+            Backend Developer • Available for Remote Opportunities
 
-            <div class="job">
-                <h3>Property Management System</h3>
-                <ul>
-                    <li>Web app for managing properties and tenants.</li>
-                    <li>Live: https://siteryxhome.rf.gd</li>
-                    <li>GitHub: https://github.com/TimmyLEEY/property-management-system</li>
-                </ul>
-            </div>
-
-        </div>
+        </footer>
 
     </div>
 
